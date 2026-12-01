@@ -34,7 +34,7 @@ Nothing reaches a client until you publish it yourself. The old tool names (`cre
 
 ## Install
 
-1. Create a free account at [app.temporevenue.com](https://app.temporevenue.com/en/login?utm_source=github&utm_medium=readme) (your first draft is free, no card). Publishing a contract for signature uses credits, from $2 each, $5 for 3 or $17 for 10 (R$9.90, R$24.90 and R$79.90 in Brazilian reais when the app is in Portuguese).
+1. Create a free account at [app.temporevenue.com](https://app.temporevenue.com/en/login?utm_source=github&utm_medium=readme) (your first draft is free, no card). Publishing a contract for signature uses credits, from $2 each, $5 for 3 or $16 for 10 (R$9.90, R$24.90 and R$79.90 in Brazilian reais when the app is in Portuguese).
 2. Create an API key on the [Integrations page](https://app.temporevenue.com/en/integrations).
 3. Add the server to your client.
 
