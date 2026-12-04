@@ -17,7 +17,7 @@ npx -y @temporevenue/mcp --demo
 npx -y @temporevenue/mcp --demo "We need a Shopify redesign, Stripe checkout and QuickBooks sync"
 ```
 
-Demo mode runs locally. It exposes the same five tools as the live server and answers `create_contract` with a rule-based estimate: deliverables, hours, a scope risk buffer and a fixed price. Nothing is created and nothing leaves your machine. There is also a [browser version](https://temporevenue.com/resources/chat-to-sow-generator/).
+Demo mode runs locally. It exposes the same five tools as the live server, plus the local-only `calculate_sow_pricing`, and answers `create_contract` with a rule-based estimate: deliverables, hours, a scope risk buffer and a fixed price. Nothing is created and nothing leaves your machine. There is also a [browser version](https://temporevenue.com/resources/chat-to-sow-generator/).
 
 ## Tools
 
